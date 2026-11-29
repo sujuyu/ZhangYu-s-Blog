@@ -4,6 +4,7 @@
 
 ### 文章列表 (按更新时间倒序)
 
+- [如果我想数值计算更准一点](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/%E5%A6%82%E6%9E%9C%E6%88%91%E6%83%B3%E6%95%B0%E5%80%BC%E8%AE%A1%E7%AE%97%E6%9B%B4%E5%87%86%E4%B8%80%E7%82%B9)
 - [为 PyTorch CachingHostAllocator 补齐用户可控 Memory Pool 能力](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/%E4%B8%BA%20PyTorch%20CachingHostAllocator%20%E8%A1%A5%E9%BD%90%E7%94%A8%E6%88%B7%E5%8F%AF%E6%8E%A7%20Memory%20Pool%20%E8%83%BD%E5%8A%9B)
 - [Triton的优化是个黑盒: 多做一次归约, GEMM反而快了](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/Triton%E7%9A%84%E4%BC%98%E5%8C%96%E6%98%AF%E4%B8%AA%E9%BB%91%E7%9B%92%3A%20%E5%A4%9A%E5%81%9A%E4%B8%80%E6%AC%A1%E5%BD%92%E7%BA%A6%2C%20GEMM%E5%8F%8D%E8%80%8C%E5%BF%AB%E4%BA%86)
 - [模型优化工程实践: fix BN带来的数值溢出与cat造成的显存尖峰问题](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/%E6%A8%A1%E5%9E%8B%E4%BC%98%E5%8C%96%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5%3A%20fix%20BN%E5%B8%A6%E6%9D%A5%E7%9A%84%E6%95%B0%E5%80%BC%E6%BA%A2%E5%87%BA%E4%B8%8Ecat%E9%80%A0%E6%88%90%E7%9A%84%E6%98%BE%E5%AD%98%E5%B0%96%E5%B3%B0%E9%97%AE%E9%A2%98)
