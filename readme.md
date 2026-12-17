@@ -4,6 +4,7 @@
 
 ### 文章列表 (按更新时间倒序)
 
+- [RTP支持PyTorch模型预测打分启航](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/RTP%E6%94%AF%E6%8C%81PyTorch%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E6%89%93%E5%88%86%E5%90%AF%E8%88%AA)
 - [算子加速入门: 从eager和手写CUDA到Triton](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/%E7%AE%97%E5%AD%90%E5%8A%A0%E9%80%9F%E5%85%A5%E9%97%A8%3A%20%E4%BB%8Eeager%E5%92%8C%E6%89%8B%E5%86%99CUDA%E5%88%B0Triton)
 - [如果我想数值计算更准一点](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/%E5%A6%82%E6%9E%9C%E6%88%91%E6%83%B3%E6%95%B0%E5%80%BC%E8%AE%A1%E7%AE%97%E6%9B%B4%E5%87%86%E4%B8%80%E7%82%B9)
 - [为 PyTorch CachingHostAllocator 补齐用户可控 Memory Pool 能力](https://github.com/sujuyu/ZhangYu-s-Blog/tree/main/%E4%B8%BA%20PyTorch%20CachingHostAllocator%20%E8%A1%A5%E9%BD%90%E7%94%A8%E6%88%B7%E5%8F%AF%E6%8E%A7%20Memory%20Pool%20%E8%83%BD%E5%8A%9B)
